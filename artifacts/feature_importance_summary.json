@@ -1,0 +1,390 @@
+{
+  "task": "Phase 7 - LightGBM Feature Importance Analysis",
+  "model_file": "lightgbm_baseline.txt",
+  "total_trees": 327,
+  "total_features": 432,
+  "total_splits": 9810,
+  "total_gain": 2002297.76,
+  "features_with_zero_split": 94,
+  "features_with_zero_gain": 94,
+  "distribution_by_type": {
+    "categorical": {
+      "feature_count": 31,
+      "split_importance_sum": 2330,
+      "split_importance_pct": 23.751,
+      "gain_importance_sum": 371068.08,
+      "gain_importance_pct": 18.532
+    },
+    "numerical": {
+      "feature_count": 401,
+      "split_importance_sum": 7480,
+      "split_importance_pct": 76.249,
+      "gain_importance_sum": 1631229.68,
+      "gain_importance_pct": 81.468
+    }
+  },
+  "top_20_by_gain": [
+    {
+      "feature": "V258",
+      "feature_type": "numerical",
+      "split_importance": 31,
+      "gain_importance": 195975.24126434326,
+      "gain_percentage": 9.787517361070005,
+      "gain_rank": 1,
+      "split_rank": 60
+    },
+    {
+      "feature": "V91",
+      "feature_type": "numerical",
+      "split_importance": 17,
+      "gain_importance": 105709.3249130249,
+      "gain_percentage": 5.279400837260086,
+      "gain_rank": 2,
+      "split_rank": 98
+    },
+    {
+      "feature": "P_emaildomain",
+      "feature_type": "categorical",
+      "split_importance": 538,
+      "gain_importance": 76654.53419113159,
+      "gain_percentage": 3.828328412099985,
+      "gain_rank": 3,
+      "split_rank": 1
+    },
+    {
+      "feature": "id_31",
+      "feature_type": "categorical",
+      "split_importance": 480,
+      "gain_importance": 67398.88708114624,
+      "gain_percentage": 3.366077128761974,
+      "gain_rank": 4,
+      "split_rank": 2
+    },
+    {
+      "feature": "TransactionAmt",
+      "feature_type": "numerical",
+      "split_importance": 309,
+      "gain_importance": 64102.732820510864,
+      "gain_percentage": 3.201458543053906,
+      "gain_rank": 5,
+      "split_rank": 7
+    },
+    {
+      "feature": "V294",
+      "feature_type": "numerical",
+      "split_importance": 26,
+      "gain_importance": 58881.10866546631,
+      "gain_percentage": 2.9406769425784396,
+      "gain_rank": 6,
+      "split_rank": 75
+    },
+    {
+      "feature": "DeviceInfo",
+      "feature_type": "categorical",
+      "split_importance": 306,
+      "gain_importance": 54915.345096588135,
+      "gain_percentage": 2.7426163124198673,
+      "gain_rank": 7,
+      "split_rank": 8
+    },
+    {
+      "feature": "card2",
+      "feature_type": "numerical",
+      "split_importance": 422,
+      "gain_importance": 53728.94747543335,
+      "gain_percentage": 2.6833645046952284,
+      "gain_rank": 8,
+      "split_rank": 3
+    },
+    {
+      "feature": "D2",
+      "feature_type": "numerical",
+      "split_importance": 197,
+      "gain_importance": 46158.949977874756,
+      "gain_percentage": 2.305298982476163,
+      "gain_rank": 9,
+      "split_rank": 12
+    },
+    {
+      "feature": "card1",
+      "feature_type": "numerical",
+      "split_importance": 364,
+      "gain_importance": 46109.40235328674,
+      "gain_percentage": 2.3028244441991528,
+      "gain_rank": 10,
+      "split_rank": 4
+    },
+    {
+      "feature": "C14",
+      "feature_type": "numerical",
+      "split_importance": 127,
+      "gain_importance": 42279.73833465576,
+      "gain_percentage": 2.11156098240881,
+      "gain_rank": 11,
+      "split_rank": 22
+    },
+    {
+      "feature": "C13",
+      "feature_type": "numerical",
+      "split_importance": 223,
+      "gain_importance": 40405.59338760376,
+      "gain_percentage": 2.0179612700773397,
+      "gain_rank": 12,
+      "split_rank": 10
+    },
+    {
+      "feature": "C1",
+      "feature_type": "numerical",
+      "split_importance": 159,
+      "gain_importance": 38432.96577835083,
+      "gain_percentage": 1.919443075391479,
+      "gain_rank": 13,
+      "split_rank": 16
+    },
+    {
+      "feature": "TransactionDT",
+      "feature_type": "numerical",
+      "split_importance": 311,
+      "gain_importance": 38302.49514389038,
+      "gain_percentage": 1.9129270298356582,
+      "gain_rank": 14,
+      "split_rank": 6
+    },
+    {
+      "feature": "D15",
+      "feature_type": "numerical",
+      "split_importance": 196,
+      "gain_importance": 37425.21181678772,
+      "gain_percentage": 1.8691132003988433,
+      "gain_rank": 15,
+      "split_rank": 13
+    },
+    {
+      "feature": "V70",
+      "feature_type": "numerical",
+      "split_importance": 10,
+      "gain_importance": 35157.991455078125,
+      "gain_percentage": 1.7558822712853428,
+      "gain_rank": 16,
+      "split_rank": 140
+    },
+    {
+      "feature": "addr1",
+      "feature_type": "numerical",
+      "split_importance": 313,
+      "gain_importance": 34311.3632774353,
+      "gain_percentage": 1.7135994403849177,
+      "gain_rank": 17,
+      "split_rank": 5
+    },
+    {
+      "feature": "R_emaildomain",
+      "feature_type": "categorical",
+      "split_importance": 109,
+      "gain_importance": 34177.61793899536,
+      "gain_percentage": 1.7069198475266678,
+      "gain_rank": 18,
+      "split_rank": 24
+    },
+    {
+      "feature": "C10",
+      "feature_type": "numerical",
+      "split_importance": 17,
+      "gain_importance": 32504.52410507202,
+      "gain_percentage": 1.623361154905207,
+      "gain_rank": 19,
+      "split_rank": 98
+    },
+    {
+      "feature": "dist1",
+      "feature_type": "numerical",
+      "split_importance": 261,
+      "gain_importance": 30020.58893585205,
+      "gain_percentage": 1.4993069201168445,
+      "gain_rank": 20,
+      "split_rank": 9
+    }
+  ],
+  "top_20_by_split": [
+    {
+      "feature": "P_emaildomain",
+      "feature_type": "categorical",
+      "split_importance": 538,
+      "gain_importance": 76654.53419113159,
+      "gain_percentage": 3.828328412099985,
+      "gain_rank": 3,
+      "split_rank": 1
+    },
+    {
+      "feature": "id_31",
+      "feature_type": "categorical",
+      "split_importance": 480,
+      "gain_importance": 67398.88708114624,
+      "gain_percentage": 3.366077128761974,
+      "gain_rank": 4,
+      "split_rank": 2
+    },
+    {
+      "feature": "card2",
+      "feature_type": "numerical",
+      "split_importance": 422,
+      "gain_importance": 53728.94747543335,
+      "gain_percentage": 2.6833645046952284,
+      "gain_rank": 8,
+      "split_rank": 3
+    },
+    {
+      "feature": "card1",
+      "feature_type": "numerical",
+      "split_importance": 364,
+      "gain_importance": 46109.40235328674,
+      "gain_percentage": 2.3028244441991528,
+      "gain_rank": 10,
+      "split_rank": 4
+    },
+    {
+      "feature": "addr1",
+      "feature_type": "numerical",
+      "split_importance": 313,
+      "gain_importance": 34311.3632774353,
+      "gain_percentage": 1.7135994403849177,
+      "gain_rank": 17,
+      "split_rank": 5
+    },
+    {
+      "feature": "TransactionDT",
+      "feature_type": "numerical",
+      "split_importance": 311,
+      "gain_importance": 38302.49514389038,
+      "gain_percentage": 1.9129270298356582,
+      "gain_rank": 14,
+      "split_rank": 6
+    },
+    {
+      "feature": "TransactionAmt",
+      "feature_type": "numerical",
+      "split_importance": 309,
+      "gain_importance": 64102.732820510864,
+      "gain_percentage": 3.201458543053906,
+      "gain_rank": 5,
+      "split_rank": 7
+    },
+    {
+      "feature": "DeviceInfo",
+      "feature_type": "categorical",
+      "split_importance": 306,
+      "gain_importance": 54915.345096588135,
+      "gain_percentage": 2.7426163124198673,
+      "gain_rank": 7,
+      "split_rank": 8
+    },
+    {
+      "feature": "dist1",
+      "feature_type": "numerical",
+      "split_importance": 261,
+      "gain_importance": 30020.58893585205,
+      "gain_percentage": 1.4993069201168445,
+      "gain_rank": 20,
+      "split_rank": 9
+    },
+    {
+      "feature": "C13",
+      "feature_type": "numerical",
+      "split_importance": 223,
+      "gain_importance": 40405.59338760376,
+      "gain_percentage": 2.0179612700773397,
+      "gain_rank": 12,
+      "split_rank": 10
+    },
+    {
+      "feature": "id_30",
+      "feature_type": "categorical",
+      "split_importance": 212,
+      "gain_importance": 27313.469268798828,
+      "gain_percentage": 1.3641062663565153,
+      "gain_rank": 21,
+      "split_rank": 11
+    },
+    {
+      "feature": "D2",
+      "feature_type": "numerical",
+      "split_importance": 197,
+      "gain_importance": 46158.949977874756,
+      "gain_percentage": 2.305298982476163,
+      "gain_rank": 9,
+      "split_rank": 12
+    },
+    {
+      "feature": "D15",
+      "feature_type": "numerical",
+      "split_importance": 196,
+      "gain_importance": 37425.21181678772,
+      "gain_percentage": 1.8691132003988433,
+      "gain_rank": 15,
+      "split_rank": 13
+    },
+    {
+      "feature": "id_33",
+      "feature_type": "categorical",
+      "split_importance": 177,
+      "gain_importance": 23326.745624542236,
+      "gain_percentage": 1.164998835079944,
+      "gain_rank": 23,
+      "split_rank": 14
+    },
+    {
+      "feature": "D4",
+      "feature_type": "numerical",
+      "split_importance": 176,
+      "gain_importance": 21017.826986312866,
+      "gain_percentage": 1.0496853847115595,
+      "gain_rank": 26,
+      "split_rank": 15
+    },
+    {
+      "feature": "C1",
+      "feature_type": "numerical",
+      "split_importance": 159,
+      "gain_importance": 38432.96577835083,
+      "gain_percentage": 1.919443075391479,
+      "gain_rank": 13,
+      "split_rank": 16
+    },
+    {
+      "feature": "D3",
+      "feature_type": "numerical",
+      "split_importance": 158,
+      "gain_importance": 24521.02007675171,
+      "gain_percentage": 1.2246440323991086,
+      "gain_rank": 22,
+      "split_rank": 17
+    },
+    {
+      "feature": "card5",
+      "feature_type": "numerical",
+      "split_importance": 138,
+      "gain_importance": 18585.728395462036,
+      "gain_percentage": 0.9282200045532677,
+      "gain_rank": 29,
+      "split_rank": 18
+    },
+    {
+      "feature": "D10",
+      "feature_type": "numerical",
+      "split_importance": 134,
+      "gain_importance": 16839.628440856934,
+      "gain_percentage": 0.8410151948558582,
+      "gain_rank": 33,
+      "split_rank": 19
+    },
+    {
+      "feature": "D5",
+      "feature_type": "numerical",
+      "split_importance": 133,
+      "gain_importance": 15630.799764633179,
+      "gain_percentage": 0.7806431214308263,
+      "gain_rank": 35,
+      "split_rank": 20
+    }
+  ]
+}

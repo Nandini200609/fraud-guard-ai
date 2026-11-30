@@ -1,0 +1,50 @@
+# Git & Version Control
+.git/
+.gitignore
+
+# Python Caches & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+.pytest_cache/
+
+# Node & Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+npm-debug.log*
+
+# Raw Datasets & Heavy Parquets (190+ MB)
+data/
+processed/
+*.parquet
+processed/*.parquet
+processed/*.csv
+processed/train_merged.parquet
+processed/test_merged.parquet
+processed/sample_*.parquet
+processed/train_sample_*.parquet
+processed/val_sample_*.parquet
+processed/demo_upload_20rows.csv
+processed/demo_showcase_20rows.csv
+
+# Runtime Logs & Temporary Files
+logs/*.log
+temp/
+tmp/
+*.tmp
+*.csv.tmp
+
+# Editor configs
+.vscode/
+.idea/
+*.swp
+*.swo
