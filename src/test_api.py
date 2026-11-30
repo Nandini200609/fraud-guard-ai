@@ -399,8 +399,56 @@ def run_api_tests():
     assert cached_resp.json() == stats_data, "Cached response payload differs from initial payload"
     print("  -> PASSED: GET /stats caching invariance confirmed.")
 
+    # -------------------------------------------------------------------------
+    # TEST 20: GET /transactions returns valid empty list
+    # -------------------------------------------------------------------------
+    print("\n[TEST 20] Testing GET /transactions returns valid empty list...")
+    tx_resp = client.get("/transactions")
+    assert tx_resp.status_code == 200
+    assert "application/json" in tx_resp.headers.get("content-type", "")
+    assert tx_resp.json() == []
+    print("  -> PASSED: GET /transactions returns empty list with application/json.")
+
+    # -------------------------------------------------------------------------
+    # TEST 21: GET /metrics returns genuine offline validation metrics & curves
+    # -------------------------------------------------------------------------
+    print("\n[TEST 21] Testing GET /metrics returns genuine evaluation metrics...")
+    metrics_resp = client.get("/metrics")
+    assert metrics_resp.status_code == 200
+    assert "application/json" in metrics_resp.headers.get("content-type", "")
+    m_data = metrics_resp.json()
+
+    assert m_data["precision"] == 0.6954
+    assert m_data["recall"] == 0.5524
+    assert m_data["f1"] == 0.6157
+    assert m_data["prAuc"] == 0.64332
+
+    # Confusion matrix checks: 2x2 [[TN, FP], [FN, TP]]
+    cm = m_data["confusion"]
+    assert len(cm) == 2 and len(cm[0]) == 2 and len(cm[1]) == 2
+    assert cm[0] == [28696, 254]
+    assert cm[1] == [470, 580]
+
+    # ROC curve checks
+    roc = m_data["rocCurve"]
+    assert len(roc) >= 17
+    assert "fpr" in roc[0] and "tpr" in roc[0]
+
+    # PR curve checks
+    pr = m_data["prCurve"]
+    assert len(pr) >= 17
+    assert "recall" in pr[0] and "precision" in pr[0]
+
+    # Model comparison checks
+    comp = m_data["comparison"]
+    assert len(comp) >= 1
+    assert comp[0]["model"].startswith("Baseline")
+    assert comp[0]["precision"] == 0.6954
+    assert comp[0]["recall"] == 0.5524
+    print("  -> PASSED: GET /metrics verified with genuine evaluation metrics and curves.")
+
     final_ram = check_ram(cfg.MIN_FREE_RAM_MB)
-    print(f"\n[TEST COMPLETE] All 19 API tests passed successfully! Final available RAM: {final_ram:.1f} MB")
+    print(f"\n[TEST COMPLETE] All 21 API tests passed successfully! Final available RAM: {final_ram:.1f} MB")
     print("=" * 80)
 
 
