@@ -20,7 +20,7 @@ ENV VITE_DEMO_MODE="false"
 RUN npm run build
 
 # Stage 2: Python Runtime (FastAPI + LightGBM Inference Engine)
-FROM python:3.11-slim AS runtime
+FROM python:3.12-slim AS runtime
 WORKDIR /app
 
 # Install OpenMP runtime required by LightGBM binary booster
