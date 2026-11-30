@@ -1,4 +1,4 @@
-import type { BulkResult, DashboardStats, Envelope, HistoryQuery, ModelDashboardStats, ModelMetrics, TransactionExplanation, Tx } from '../types'
+import type { BulkResult, BulkRowItem, DashboardStats, Envelope, HistoryQuery, ModelDashboardStats, ModelMetrics, TransactionExplanation, Tx } from '../types'
 import { demoBulk, demoStats, demoTransactions } from '../data/demo'
 
 const BASE = (import.meta.env.VITE_API_BASE_URL as string | undefined)?.replace(/\/$/, '') || ''
@@ -50,7 +50,7 @@ export async function uploadTransactionsCSV(
   if (isDemoMode) {
     await wait(1000)
     const demoData = demoBulk(rowCount)
-    const csv = 'row,risk_score,status\n' + (demoData.rows ?? []).map(x => `${x.row},${x.riskScore},${x.status}`).join('\n')
+    const csv = 'row,risk_score,status\n' + (demoData.rows ?? []).map((x: BulkRowItem) => `${x.row},${x.riskScore},${x.status}`).join('\n')
     return demo({
       ...demoData,
       blob: new Blob([csv], { type: 'text/csv' }),

@@ -106,13 +106,19 @@ export interface TransactionExplanation {
   topGenuineFactors: string[]
   baseValue?: number
 }
+export interface BulkRowItem {
+  row: number
+  riskScore: number
+  status: Status
+}
+
 export interface BulkResult {
   total: number
   fraud: number
   genuine: number
   blob?: Blob
   filename?: string
-  rows?: { row: number; riskScore: number; status: Status }[]
+  rows?: BulkRowItem[]
   previewRows?: TransactionExplanation[]
   hasExplanations?: boolean
 }

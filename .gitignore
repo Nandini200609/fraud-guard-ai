@@ -34,7 +34,7 @@ yarn-debug.log*
 yarn-error.log*
 
 # Raw Datasets, Heavy Parquets & Transaction Data (Zero dataset leakage)
-data/
+/data/
 processed/
 *.parquet
 processed/*
@@ -42,6 +42,10 @@ processed/*.parquet
 processed/*.csv
 processed/demo_showcase_20rows.csv
 processed/demo_upload_20rows.csv
+
+# PRESERVE: Frontend UI data
+!frontend/src/data/
+!frontend/src/data/*
 
 # PRESERVE: Model artifacts (Total size 5.2 MB; all files < 2.2 MB)
 !artifacts/
